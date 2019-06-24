@@ -16,7 +16,6 @@
 ## User Home page
 
 ## Expense Page
-![Expense Page](https://user-images.githubusercontent.com/23148470/60022886-66df0800-9630-11e9-89b8-1dac30d4204d.jpeg)
 ![Expense Page - 1](https://user-images.githubusercontent.com/23148470/60022889-68103500-9630-11e9-90bc-d09412579641.jpeg)
 
 ## Add Expense
