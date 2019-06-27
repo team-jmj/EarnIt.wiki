@@ -2,6 +2,10 @@
 At the **Landing Page**, the user will able to sign-up for a new account or login with an existing account.
 <kbd>![Landing Page](https://user-images.githubusercontent.com/23148470/60022544-bec93f00-962f-11e9-81f5-f005eb3afae9.jpeg)</kbd>
 
+## Overview Page
+At the **Overview** page, the user or a visitor may be able to get an “at-a-glance” overview of the application.
+<kbd>![Overview Page](https://user-images.githubusercontent.com/23148470/60240794-8d2dbf00-984d-11e9-85dc-21a1ec74bdaf.jpeg)</kbd>
+
 ## Signup Page
 For first-time users, the new user would need to create an account using the **Sign-up** Page. In the **Sign-up** page, the user will input an email address, which will be used as the username, a password that needs to contain one number and be more than 6 characters long and agree to the privacy agreement.
 <kbd>![Signup Page](https://user-images.githubusercontent.com/23148470/60022702-064fcb00-9630-11e9-83b5-00c3df6caf59.jpeg)</kbd>
