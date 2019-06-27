@@ -1,5 +1,5 @@
 ## Landing Page
-At the **Landing Page**, the user will able to sign-up for a new account or login with an existing account. 
+At the **Landing Page**, the user will able to sign-up for a new account or login with an existing account.
 ![Landing Page](https://user-images.githubusercontent.com/23148470/60022544-bec93f00-962f-11e9-81f5-f005eb3afae9.jpeg)
 
 ## Signup Page
