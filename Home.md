@@ -4,4 +4,16 @@ EarnIt is a personal finance application. This web application is designed to ke
 
 <kbd>![EarnIt Home Page](https://user-images.githubusercontent.com/23148470/60022544-bec93f00-962f-11e9-81f5-f005eb3afae9.jpeg)<\kbd>
 
-##Installation Instructions
+## Installation Instruction
+* Install [Meteor](https://www.meteor.com/install)
+* Download a [copy of EarnIt project](https://github.com/team-jmj/EarnIt/archive/master.zip) or clone the project using Git.
+* To update packages used in the EarnIt project, go to the app directory of the project using the cd command.
+* In the app directory, enter the following command
+```
+meteor npm install
+```
+* To run the project, enter the following command
+```
+meteor npm run start.
+```
+* The application will be available for use in [http://localhost:3000](http://localhost:3000).
