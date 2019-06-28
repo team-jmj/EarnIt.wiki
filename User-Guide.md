@@ -40,3 +40,6 @@ The user will be able to view their expense history for each expense category. T
 ## Edit Expense
 The user will be able to edit their expense input.
 <kbd>![Edit Expense](https://user-images.githubusercontent.com/23148470/60022967-94c44c80-9630-11e9-91a0-3b0d8cc8f176.jpeg)</kbd>
+
+## Security Notes
+* To be updated ...
