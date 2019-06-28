@@ -41,5 +41,5 @@ The user will be able to view their expense history for each expense category. T
 The user will be able to edit their expense input.
 <kbd>![Edit Expense](https://user-images.githubusercontent.com/23148470/60022967-94c44c80-9630-11e9-91a0-3b0d8cc8f176.jpeg)</kbd>
 
-## Security Notes
-* To be updated ...
+## Notes and Disclaimer
+* EarnIt was developed for educational purposes only and is not intended to be used in a software product. The developers of EarnIt are not responsible for any damages that arise from using our application.
