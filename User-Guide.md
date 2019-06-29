@@ -8,7 +8,7 @@ At the **Overview** page, the user or a visitor may be able to get an “at-a-gl
 
 ## Signup Page
 For first-time users, the new user would need to create an account using the **Sign-up** Page. In the **Sign-up** page, the user will input an email address, which will be used as the username, a password that needs to contain one number and be more than 6 characters long and agree to the privacy agreement.
-<kbd>![Signup Page](https://user-images.githubusercontent.com/23148470/60022702-064fcb00-9630-11e9-83b5-00c3df6caf59.jpeg)</kbd>
+<kbd>![signup-page](https://user-images.githubusercontent.com/23148470/60382007-88f1d500-99f8-11e9-81ea-dd695c490bd1.jpeg)</kbd>
 
 ## Login Page
 Existing users will be able to log in to their account using the **Login** Page. If the user has forgotten their password, the user may use the “Forgot your password” feature to receive a temporary password.
@@ -24,6 +24,7 @@ At the **Profile** page, the user is able to enter their earnings/income. The hi
 
 ## User Home page
 At the **User home** page, the user is able to visually see all their income and expenses for the current month and current year. This page will also allow the user to check if they have reached their monthly savings goal.
+<kbd>![user-home page](https://user-images.githubusercontent.com/23148470/60382008-8becc580-99f8-11e9-9d70-ca994df4f068.jpeg)</kbd>
 
 ## Expense Page
 At the Expense page, the user is able to create categories for expenses. For each category, the user is able to add user expenses or view their expense history for a specific category. 
