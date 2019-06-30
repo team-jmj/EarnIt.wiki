@@ -11,7 +11,7 @@ For first-time users, the new user would need to create an account using the **S
 <kbd>![signup-page](https://user-images.githubusercontent.com/23148470/60382007-88f1d500-99f8-11e9-81ea-dd695c490bd1.jpeg)</kbd>
 
 ## Login Page
-Existing users will be able to log in to their account using the **Login** Page. If the user has forgotten their password, the user may use the “Forgot your password” feature to receive a temporary password.
+Existing users will be able to log in to their account using the **Login** Page. If the user has forgotten their password, the user may use the “Forgot your password” feature to send a link to their email and reset their password.
 <kbd>![Login Page](https://user-images.githubusercontent.com/23148470/60022735-1798d780-9630-11e9-8971-48a063cc1ac7.jpeg)</kbd>
 
 ## Create Profile Page
