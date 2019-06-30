@@ -17,3 +17,4 @@ meteor npm install
 meteor npm run start.
 ```
 * The application will be available for use in [http://localhost:3000](http://localhost:3000).
+* If you would like to enable emails for the forgot password feature, you will need to follow additional instructions detailed [here](https://www.tutorialspoint.com/meteor/meteor_email.htm).
